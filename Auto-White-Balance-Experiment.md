@@ -9,5 +9,5 @@ With the Pi Ribbon Camera, Trackerbox2 was able to track the Power Cube until it
 With the Microsoft LifeCam HD-3000, It was able to track the Power Cube until it took up the entire screen. It was able to track the entire time. It was running at ~4.8 fps and a latency of 1.5 Seconds. It was the size of a usb life camera Life camera.
 
 Questions:
--Prefer Distance of tracking vs. Size/type of connection of Camera
--How close does fab need to track up to
+* Prefer Distance of tracking vs. Size/type of connection of Camera
+* How close does fab need to track up to

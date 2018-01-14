@@ -2,7 +2,7 @@ The experiment was to determine how auto white balance affects Trackerbox2, and 
 
 There are 2 types of camera's tested:
 - Microsoft LifeCam HD-3000
-- Official Pi Ribbon Camera Model 2.0
+- Official Pi Ribbon Camera Model 2.0 (https://www.buyapi.ca/product/raspberry-pi-8mp-camera-board-v2/)
 
 With the Pi Ribbon Camera, Trackerbox2 was able to track the Power Cube until it took up about 60% of the screen, then it was unable to reliably track the cube. It also was running at ~5.5 fps and a latency of 1.5 Seconds. It was about the size of a Nickel
 

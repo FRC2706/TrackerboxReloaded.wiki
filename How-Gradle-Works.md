@@ -1,1 +1,0 @@
-http://igorpopov.io/2014/05/01/understanding-gradle/

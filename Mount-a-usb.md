@@ -16,7 +16,7 @@ Step 4: Edit fstab
 
 Step 5: Type stuff in fstab
 
-Type: `/dev/sda1 /home/pi/TrackerboxReloaded/imagedump auto sync 0 0`
+Type this onto the next available line: `/dev/sda1 /home/pi/TrackerboxReloaded/imagedump auto sync 0 0`
 
 Step 6: Reboot
 

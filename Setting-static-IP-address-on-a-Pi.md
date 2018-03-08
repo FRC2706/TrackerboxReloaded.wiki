@@ -61,3 +61,17 @@ Ken.
     }
 
     > sudo reboot
+
+
+# Setting up the wired network
+
+    # Enable static IP on the robot network
+    # /etc/network/interfaces should look like...
+    
+    auto eth0
+    iface eth0 inet static
+        address 10.27.6.240
+        netmask 255.0.0.0
+        gateway 10.27.6.1
+
+    > sudo reboot
